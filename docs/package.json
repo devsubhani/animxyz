@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "gridsome build",
-    "start": "gridsome develop",
+    "build": "node init && gridsome build",
+    "start": "node init && gridsome develop",
     "test:build": "gridsome build && http-server dist --silent",
     "explore": "gridsome explore"
   },

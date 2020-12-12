@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "start": "PORT=8080 SKIP_PREFLIGHT_CHECK=true react-scripts start"
+    "start": "node init && PORT=8080 SKIP_PREFLIGHT_CHECK=true react-scripts start"
   },
   "dependencies": {
     "@animxyz/react": "^0.1.0",
