@@ -36,12 +36,12 @@
   "sass": "src/animxyz.scss",
   "style": "dist/animxyz.css",
   "scripts": {
-    "build": "run-s build:clean build:main build:autoprefix build:cleancss build:stats",
-    "build:autoprefix": "postcss --use autoprefixer --map false --output dist/animxyz.css dist/animxyz.css",
-    "build:cleancss": "cleancss -o dist/animxyz.min.css dist/animxyz.css",
-    "build:clean": "rimraf dist",
-    "build:main": "sass build.scss dist/animxyz.css",
-    "build:stats": "node buildStats.js dist/animxyz.min.css"
+    "build": "node init && run-s build:clean build:main build:autoprefix build:cleancss build:stats",
+    "build:autoprefix": "node init && postcss --use autoprefixer --map false --output dist/animxyz.css dist/animxyz.css",
+    "build:cleancss": "node init && cleancss -o dist/animxyz.min.css dist/animxyz.css",
+    "build:clean": "node init && rimraf dist",
+    "build:main": "node init && sass build.scss dist/animxyz.css",
+    "build:stats": "node init && node buildStats.js dist/animxyz.min.css"
   },
   "devDependencies": {
     "autoprefixer": "^10.1.0",
