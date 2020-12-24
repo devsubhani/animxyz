@@ -39,9 +39,9 @@
   "jsdelivr": "dist/VueAnimXyz.js",
   "cdn": "dist/VueAnimXyz.js",
   "scripts": {
-    "build": "run-s build:clean build:main",
-    "build:clean": "rimraf dist",
-    "build:main": "bili"
+    "build": "node init && run-s build:clean build:main",
+    "build:clean": "node init && rimraf dist",
+    "build:main": "node init && bili"
   },
   "dependencies": {
     "@animxyz/core": "^0.1.1",
