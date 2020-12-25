@@ -39,11 +39,11 @@
   "jsdelivr": "dist/VueAnimXyz.js",
   "cdn": "dist/VueAnimXyz.js",
   "scripts": {
-    "build": "run-s build:clean build:main",
-    "build:clean": "rimraf dist",
-    "build:vue2": "bili src/vue2 -d dist/vue2",
-    "build:vue3": "bili src/vue3 -d dist/vue3",
-    "build:main": "run-p build:vue2 build:vue3",
+    "build": "node init && run-s build:clean build:main",
+    "build:clean": "node init && rimraf dist",
+    "build:vue2": "node init && bili src/vue2 -d dist/vue2",
+    "build:vue3": "node init && bili src/vue3 -d dist/vue3",
+    "build:main": "node init && run-p build:vue2 build:vue3",
     "postbuild": "node scripts/installVersion.js vue2",
     "postinstall": "node scripts/installVersion.js"
   },

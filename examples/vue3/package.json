@@ -3,10 +3,12 @@
   "version": "0.1.1",
   "private": true,
   "scripts": {
-    "start": "vue-cli-service serve"
+    "start": "node init && vue-cli-service serve"
   },
   "workspaces": {
-    "nohoist": ["@vue/**"]
+    "nohoist": [
+      "@vue/**"
+    ]
   },
   "dependencies": {
     "@animxyz/vue": "^0.1.1",
